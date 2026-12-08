@@ -2,8 +2,8 @@ from utils.calculator import add_nums, divide_nums,subtract_nums,power_nums,mult
      
 
 if __name__ == "__main__":
-    print(add_nums(5, 10))
-    print(divide_nums(10, 2))
-    print(subtract_nums(10, 5))
-    print(power_nums(2, 3))
-    print(multiply_nums(5, 10))
+    print("addition",add_nums(5, 10))
+    print("Division",divide_nums(10, 2))
+    print("Subtraction",subtract_nums(10, 5))
+    print("Power",power_nums(2, 3))
+    print("Multiplication",multiply_nums(5, 10))
